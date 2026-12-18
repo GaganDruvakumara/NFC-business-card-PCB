@@ -24,4 +24,5 @@ Back:
 ## JLC PCB Order
 
 [BOM](https://github.com/GaganDruvakumara/NFC-business-card-PCB/blob/main/production/NFCCard_bom.csv)
+<br>
 <img width="322" height="547" alt="image" src="https://github.com/user-attachments/assets/5676fa39-1fc2-4f43-9060-8d1bdc85ec0a" />
