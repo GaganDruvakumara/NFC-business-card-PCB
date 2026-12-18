@@ -993,6 +993,10 @@
 		(uuid "1178ce3d-d8bf-4e24-b936-f35afc152611")
 	)
 	(no_connect
+		(at 143.51 74.93)
+		(uuid "640c3482-7320-46e4-8bdb-49afc00e20cf")
+	)
+	(no_connect
 		(at 123.19 80.01)
 		(uuid "66ac9713-a614-4719-9282-ace893b6f923")
 	)
